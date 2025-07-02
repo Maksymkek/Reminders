@@ -1,0 +1,772 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "" : {
+
+    },
+    "%@" : {
+
+    },
+    "%lld" : {
+
+    },
+    "1" : {
+
+    },
+    "Access to reminders is denied. Please enable access in settings." : {
+      "comment" : "EKSyncError permissionDenied",
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Дозвіл до нагадувань не наданий. Будь-ласка, надайте його в налаштуваннях"
+          }
+        }
+      }
+    },
+    "Add" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Додати"
+          }
+        }
+      }
+    },
+    "Add list" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Додати список"
+          }
+        }
+      }
+    },
+    "AI List" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AI список"
+          }
+        }
+      }
+    },
+    "all" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "всі"
+          }
+        }
+      }
+    },
+    "An undefined error occurred during synchronization." : {
+      "comment" : "EKSyncError undefined",
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Під час синхронізації сталася невизначена помилка."
+          }
+        }
+      }
+    },
+    "any" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "будь-який"
+          }
+        }
+      }
+    },
+    "Cancel" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Скасувати"
+          }
+        }
+      }
+    },
+    "Create List" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Створити список"
+          }
+        }
+      }
+    },
+    "Create reminder" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Створити нагадування"
+          }
+        }
+      }
+    },
+    "Creation error" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Помилка створення"
+          }
+        }
+      }
+    },
+    "Custom" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Власний"
+          }
+        }
+      }
+    },
+    "daily" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "щодня"
+          }
+        }
+      }
+    },
+    "Date" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Дата"
+          }
+        }
+      }
+    },
+    "Day Type" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Тип дня"
+          }
+        }
+      }
+    },
+    "Days of Week" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "дні неділі"
+          }
+        }
+      }
+    },
+    "db_error_description_connection_failed" : {
+      "comment" : "Error description for database connection failure",
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Помилка з базою даних, звʼязок втрачений"
+          }
+        }
+      }
+    },
+    "db_error_description_operation_failed_format" : {
+      "comment" : "Error description for operation failure with placeholders for operation and reason",
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Помилка з базою даних, операція %1$@ недоступна через %2$@"
+          }
+        }
+      }
+    },
+    "db_error_description_record_not_found_format" : {
+      "comment" : "Error description when a record by ID is not found (uses recordID)",
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Помилка з базою даних, не знайдено запису"
+          }
+        }
+      }
+    },
+    "db_error_description_unknown" : {
+      "comment" : "Generic unknown database error description",
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Помилка з базою даних, невідома помилка"
+          }
+        }
+      }
+    },
+    "db_failure_reason_connection_failed" : {
+      "comment" : "Failure reason when the app cannot connect to the database server",
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Помилка з базою даних, звʼязок втрачено"
+          }
+        }
+      }
+    },
+    "db_failure_reason_operation_failed_format" : {
+      "comment" : "Failure reason for an operation failure with operation and object placeholders",
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Помилка з базою даних, невірна операція"
+          }
+        }
+      }
+    },
+    "db_failure_reason_record_not_found" : {
+      "comment" : "Failure reason when a requested record is missing",
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Не знайдено запису "
+          }
+        }
+      }
+    },
+    "db_failure_reason_unknown" : {
+      "comment" : "Failure reason when no extra info is available",
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Невідома операція"
+          }
+        }
+      }
+    },
+    "Default list" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Список"
+          }
+        }
+      }
+    },
+    "Delete" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Видалити"
+          }
+        }
+      }
+    },
+    "Done" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Готово"
+          }
+        }
+      }
+    },
+    "Each" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Кожен"
+          }
+        }
+      }
+    },
+    "Edit" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Редагувати"
+          }
+        }
+      }
+    },
+    "Edit Filters" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Редагувати фільтри"
+          }
+        }
+      }
+    },
+    "End Date" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Дата закінчення"
+          }
+        }
+      }
+    },
+    "Every" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Кожен"
+          }
+        }
+      }
+    },
+    "filters" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "фільтрів"
+          }
+        }
+      }
+    },
+    "Filters" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Фільтри"
+          }
+        }
+      }
+    },
+    "form_error_empty_field_format" : {
+      "comment" : "Error shown when a required field is empty; includes the field name",
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Заповніть поле %1$@ у формі"
+          }
+        }
+      }
+    },
+    "form_error_invalid_format_format" : {
+      "comment" : "Error when a field has invalid format; includes field name and expected format",
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Невірний формат поля %1$@, очікується формат %2$@"
+          }
+        }
+      }
+    },
+    "Frequency" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Частота"
+          }
+        }
+      }
+    },
+    "From" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "З початку"
+          }
+        }
+      }
+    },
+    "Include reminders matching" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Включаючи нагадування"
+          }
+        }
+      }
+    },
+    "Info" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Детально"
+          }
+        }
+      }
+    },
+    "List" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Список"
+          }
+        }
+      }
+    },
+    "List name" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Імʼя списку"
+          }
+        }
+      }
+    },
+    "List type" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Тип списку"
+          }
+        }
+      }
+    },
+    "monthly" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "щомісяця"
+          }
+        }
+      }
+    },
+    "My Lists" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Мої списки"
+          }
+        }
+      }
+    },
+    "No lists found" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Списків не знайдено"
+          }
+        }
+      }
+    },
+    "No reminders" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Нагадувань не знайдено"
+          }
+        }
+      }
+    },
+    "Notes" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Нотатки"
+          }
+        }
+      }
+    },
+    "OK" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Добре"
+          }
+        }
+      }
+    },
+    "On the" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "У"
+          }
+        }
+      }
+    },
+    "Save" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Зберегти"
+          }
+        }
+      }
+    },
+    "Select Filters" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Оберіть фільтри"
+          }
+        }
+      }
+    },
+    "Select list for the reminder" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Оберіть список для нагадувань"
+          }
+        }
+      }
+    },
+    "Select list type" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Оберіть тип списку"
+          }
+        }
+      }
+    },
+    "Select lists" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Оберіть списки"
+          }
+        }
+      }
+    },
+    "Select mode" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Режим вибору"
+          }
+        }
+      }
+    },
+    "Select Tags" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Оберіть теги"
+          }
+        }
+      }
+    },
+    "Selected Filters" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Обрані фільтри"
+          }
+        }
+      }
+    },
+    "Selected lists" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Обрані списки"
+          }
+        }
+      }
+    },
+    "Show completed" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Показати виконані"
+          }
+        }
+      }
+    },
+    "Show overdue" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Показати прострочені"
+          }
+        }
+      }
+    },
+    "Smart List" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Смарт список"
+          }
+        }
+      }
+    },
+    "Sort By" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сортувати за"
+          }
+        }
+      }
+    },
+    "Sort Order" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Порядок сортування"
+          }
+        }
+      }
+    },
+    "Tag form" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Форма тегу"
+          }
+        }
+      }
+    },
+    "Tag name" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Назва тегу"
+          }
+        }
+      }
+    },
+    "The specified calendar could not be found." : {
+      "comment" : "EKSyncError calendarNotFound",
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Календар не знайдено у "
+          }
+        }
+      }
+    },
+    "The specified reminder could not be found." : {
+      "comment" : "EKSyncError reminderNotFound",
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Нагадування не знайдено"
+          }
+        }
+      }
+    },
+    "Time" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Час"
+          }
+        }
+      }
+    },
+    "Title" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Назва"
+          }
+        }
+      }
+    },
+    "To" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "До"
+          }
+        }
+      }
+    },
+    "Week Number" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Номер тижня"
+          }
+        }
+      }
+    },
+    "weekly" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "щотижня"
+          }
+        }
+      }
+    },
+    "yearly" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "щороку"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.1"
+}
